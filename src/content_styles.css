@@ -2,7 +2,7 @@
     Normal stylings
 */
 
-:root { /* Modal Vars */
+.fediactmodal { /* Modal Vars */
     --bg: #eee;
     --fg: #494949;
     --border: rgba(120,120,130,0.3);
@@ -11,7 +11,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    :root {
+    .fediactmodal {
         --bg: #24262d;
         --fg: white;
     }
